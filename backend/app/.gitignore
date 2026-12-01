@@ -1,0 +1,47 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Local database
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# User uploads and generated files
+backend/app/uploads/
+backend/generated_pdfs/
+
+# Old backups
+backend/backup_before_ml_improvement/
+
+# Large GloVe files
+backend/embeddings/glove.6B.zip
+backend/embeddings/glove.6B.100d.txt
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

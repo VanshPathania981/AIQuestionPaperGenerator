@@ -1,0 +1,12 @@
+question_text,question_type,marks,topic_name,difficulty,subject
+"If A = {1, 2} and B = {a, b}, how many relations can be defined from A to B?",MCQ,2,Relations and Functions,Easy,Mathematics
+Define a relation from set A to set B. Give an example.,SHORT_ANSWER,3,Relations and Functions,Easy,Mathematics
+"Explain reflexive, symmetric and transitive relations with suitable examples.",LONG_ANSWER,8,Relations and Functions,Medium,Mathematics
+What is a one-one function? Give an example.,SHORT_ANSWER,4,Relations and Functions,Medium,Mathematics
+A relation from set A to set B is a subset of which set?,MCQ,1,Relations and Functions,Easy,Mathematics
+"If A has 2 elements and B has 3 elements, how many ordered pairs are in A × B?",MCQ,1,Relations and Functions,Easy,Mathematics
+A function is a special type of which mathematical structure?,MCQ,1,Relations and Functions,Easy,Mathematics
+What is the domain of a function?,MCQ,1,Relations and Functions,Medium,Mathematics
+Define a relation between two sets.,SHORT_ANSWER,1,Relations and Functions,Easy,Mathematics
+Differentiate between the domain and range of a function.,SHORT_ANSWER,1,Relations and Functions,Easy,Mathematics
+Explain the different types of functions with suitable examples.,LONG_ANSWER,5,Relations and Functions,Medium,Mathematics

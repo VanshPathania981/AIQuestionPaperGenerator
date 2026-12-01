@@ -1,0 +1,169 @@
+question_text,question_type,marks,topic_name,difficulty,subject
+A method is to be written to search an array for a value that is larger than a given item and return its index. The problem specification does not indicate what should be returned if there are several such values in the array. Which of the following actions would be best?,MCQ,1,computer science,Easy,Computer Science
+"In the program below, y is a positive integer (e.g. l, 2, 3, ...).
+ result ← 0
+ REPEAT 3 TIMES {
+ REPEAT y TIMES {
+ result ← result + 1
+ }
+ }",MCQ,1,computer science,Easy,Computer Science
+Which of the following has the greatest potential for compromising a user's personal privacy?,MCQ,1,computer science,Hard,Computer Science
+Which of the following is NOT a property of bitmap graphics?,MCQ,1,computer science,Easy,Computer Science
+"Two expressions E and F are said to be unifiable if there are substitutions for the variables of E and F that make the expressions lexically identical. In the following three expressions, only w, x, y, and z are variables.
+I. f(w,w)
+II. f(x,1)
+III. f(y,g(z))
+Which pairs of these expressions is (are) pairs of unifiable expressions?",MCQ,1,computer science,Medium,Computer Science
+"A particular disk unit uses a bit string to record the occupancy or vacancy of its tracks, with O denoting vacant and 1 denoting occupied. A 32-bit segment of this string has the hexadecimal value D4FE2003. The percentage of occupied tracks for the corresponding part of the disk, to the nearest percent, is",MCQ,1,computer science,Hard,Computer Science
+"Array A contains 256 elements of 4 bytes each. Its first element is stored at physical address 4,096.
+Array B contains 512 elements of 4 bytes each. Its first element is stored at physical address 8,192.
+Assume that only arrays A and B can be cached in an initially empty, physically addressed, physically tagged, direct-mapped, 2K-byte cache with an 8-byte block size. The following loop is then executed.
+for (i = 0; i < 256; i++)
+        A[i] = A[i] + B[2*i];
+During the execution of the loop, how many bytes will be written to memory if the cache has a write-through policy?",MCQ,1,computer science,Easy,Computer Science
+"What is the rank of the following matrix? A = [[1, 1, 1], [1, 1, 1], [1, 1, 1]]",MCQ,1,computer science,Easy,Computer Science
+"If N is the number of instances in the training dataset, nearest neighbors has a classification run time of",MCQ,1,computer science,Easy,Computer Science
+"Statement 1| RELUs are not monotonic, but sigmoids are monotonic. Statement 2| Neural networks trained with gradient descent with high probability converge to the global optimum.",MCQ,1,computer science,Hard,Computer Science
+"Statement 1| The Stanford Sentiment Treebank contained movie reviews, not book reviews. Statement 2| The Penn Treebank has been used for language modeling.",MCQ,1,computer science,Easy,Computer Science
+Which is true about Batch Normalization?,MCQ,1,computer science,Easy,Computer Science
+Which among them has the strongest wireless security?,MCQ,1,computer science,Easy,Computer Science
+"Encryption and decryption provide secrecy, or condentiality, but not",MCQ,1,computer science,Medium,Computer Science
+Encapsulating Security Payload (ESP) belongs to which Internet Security Protocol?,MCQ,1,computer science,Easy,Computer Science
+The bandwidth of an analog signal is 4kHz. An A/D converter is used to convert the signal from analog to digital. What is the minimum sampling rate for eliminating the aliasing problem? (in kHz),MCQ,1,computer science,Easy,Computer Science
+How many trees are there on 5 unlabeled vertices?,MCQ,1,computer science,Easy,Computer Science
+"Let a undirected graph G with edges E = {<0,2>, <2,4>, <3,4>, <1,4>}, which <A,B> represent Node A is connected to Node B. What is the minimum vertex cover of G if 0 is one of vertex cover? Represent the vertex cover in a list of ascending order.",MCQ,1,computer science,Easy,Computer Science
+Roughly how many bits are required on the average to describe to 3 digit accuracy the decay time (in years) of a radium atom if the half-life of radium is 80 years? Note that half-life is the median of the distribution.,MCQ,1,computer science,Medium,Computer Science
+"Maximize the entropy $H(X)$ of a non-negative integer-valued random variable $X$, taking values from 0 to infinity, subject to the constraint $E(X)=1$. Use base 2 logarithm to evaluate $H(X)$.",MCQ,1,computer science,Easy,Computer Science
+In BASIC the RND function is used to generate a random number between 0 and 1. What statements would you use to: (a) generate integral random number between 0 and X - 1? (b) generate integral random number between 1 and X? (c) simulate the toss of a cubical die? (d) simulate a binary random choice taking values 1 or 2?,MCQ,1,computer science,Easy,Computer Science
+List the common types of registers used in the computer and statetheir purpose.,MCQ,1,computer science,Easy,Computer Science
+"You have just received a Basic Assembler Language programyou ran. As you turn to the execution page to check theprintout, you find that every fourth line of the program reads, for example, PSW =... 00004F17B4C4. What is the PSW and what information does it provide? In addition, what informationis provided in the three lines following the PSW statement?",MCQ,1,computer science,Easy,Computer Science
+"To compute the matrix product M_1M_2, where M_1 has p rows and q columns and where M_2 has q rows and r columns, takes time proportional to pqr, and the result is a matrix of p rows and r columns. Consider the product of three matrices N_1N_2N_3 that have, respectively, w rows and x columns, x rows and y columns, and y rows and z columns. Under what condition will it take less time to compute the product as (N_1N_2)N_3 (i.e., multiply the first two matrices first) than to compute it as N_1(N_2 N_3)?",MCQ,1,computer science,Medium,Computer Science
+"Which of the following problems can be solved by a standard greedy algorithm?
+I. Finding a minimum spanning tree in an undirected graph with positive-integer edge weights
+II. Finding a maximum clique in an undirected graph
+III. Finding a maximum flow from a source node to a sink node in a directed graph with positive-integer edge capacities",MCQ,1,computer science,Easy,Computer Science
+Neural networks:,MCQ,1,computer science,Medium,Computer Science
+"Statement 1| After mapped into feature space Q through a radial basis kernel function, 1-NN using unweighted Euclidean distance may be able to achieve better classification performance than in original space (though we can’t guarantee this). Statement 2| The VC dimension of a Perceptron is smaller than the VC dimension of a simple linear SVM.",MCQ,1,computer science,Hard,Computer Science
+Statement 1| Highway networks were introduced after ResNets and eschew max pooling in favor of convolutions. Statement 2| DenseNets usually cost more memory than ResNets.,MCQ,1,computer science,Medium,Computer Science
+Which of the following tasks can be best solved using Clustering.,MCQ,1,computer science,Easy,Computer Science
+The digest created by a hash function is normally called a,MCQ,1,computer science,Hard,Computer Science
+"What is the number of labelled forests on 10 vertices with 5 connected components, such that vertices 1, 2, 3, 4, 5 all belong to different connected components?",MCQ,1,computer science,Hard,Computer Science
+"For the signal f(t)=3sin(200πt)+ 6sin(400πt) + sin(500πt), determine the minimum sampling requency (in πHz) satisfying the Nyquist criterion.",MCQ,1,computer science,Medium,Computer Science
+Develop a FORTRAN subroutine that sorts a list of N elements and arranges them in ascending order.,MCQ,1,computer science,Hard,Computer Science
+Write a BASIC program which converts inches to feet and inches.,MCQ,1,computer science,Medium,Computer Science
+An online store uses 6-bit binary sequences to identify each unique item for sale. The store plans to increase the number of items it sells and is considering using 7-bit binary sequences. Which of the following best describes the result of using 7-bit sequences instead of 6- bit sequences?,MCQ,1,computer science,Easy,Computer Science
+"""Magic memory""' has two operations: Read and Clear. Both are indivisible and mutually exclusive. Clear sets the magic memory to zero. Read returns a value that represents the number of Read operations since the last Clear operation. Which of the following is (are) true of ""Magic memory""?
+I. It can provide the functionality of an atomic Test-and-Set.
+II. It can be used to coordinate processes running on a shared-memory multiprocessor.
+III. It is only useful on a multiprocessor.",MCQ,1,computer science,Easy,Computer Science
+"Consider the following grammar.
+S → ( S )
+S → x
+Which of the following statements is (are) true?
+I. The grammar is ambiguous.
+II. The grammar is suitable for top-down parsing.
+III. The grammar is suitable for bottom-up parsing.",MCQ,1,computer science,Medium,Computer Science
+"Let M be a single-tape, deterministic Turing machine with tape alphabet {blank,0,1}, and let C denote the (possibly infinite) computation of M starting with a blank tape. The input to each problem below is M, together with a positive integer n. Which of the following problems is (are) decidable?
+I. The computation C lasts for at least n steps.
+II. The computation C lasts for at least n steps, and M prints a 1 at some point after the nth step.
+III. M scans at least n distinct tape squares during the computation C.",MCQ,1,computer science,Medium,Computer Science
+Suppose your model is overfitting. Which of the following is NOT a valid way to try and reduce the overfitting?,MCQ,1,computer science,Hard,Computer Science
+Which of the following is a remote Trojan?,MCQ,1,computer science,Medium,Computer Science
+A session symmetric key between two parties is used,MCQ,1,computer science,Hard,Computer Science
+"Consider Convolutional Neural Network D2 which takes input images of size 32x32 with 1 colour channels. The first layer of D2 uses 4 filters of size 5x5, a stride of 2, and zero-padding of width 1. Consider CNN D2 which takes input images of size 32x32 with 1 colour channels. The first layer of D2 uses 4 filters of size 5x5, a stride of 2, and zero-padding of width 1. What would be the total size of the flattened output vector from each filter?",MCQ,1,computer science,Hard,Computer Science
+What is the number of labelled rooted forests on 6 vertices,MCQ,1,computer science,Easy,Computer Science
+A remote database contains 30 seconds of color motion-video. The video sequence is of the format (352 ́288 pixels) with RGB digitization at 30 frames per second. Find the the data rate for this motion-video in Mbits/s (3 sig. fig.).,MCQ,1,computer science,Hard,Computer Science
+State the basic laws of Boolean algebra.,MCQ,1,computer science,Easy,Computer Science
+Obtain the 15's and 16's complement of the following hexadecimalnumbers: a) FFOb) 1234c) ABCDd) 0000,MCQ,1,computer science,Medium,Computer Science
+A sorted list of numbers contains 500 elements. Which of the following is closest to the maximum number of list elements that will be examined when performing a binary search for a value in the list?,MCQ,1,computer science,Easy,Computer Science
+"Mergesort works by splitting a list of n numbers in half, sorting each half recursively, and merging the two halves. Which of the following data structures will allow mergesort to work in O(n log n) time?
+I. A singly linked list
+II. A doubly linked list
+III. An array",MCQ,1,computer science,Medium,Computer Science
+"Assume that a debugger places a breakpoint at a load instruction at virtual address 0x77E81234 (hexadecimal notation) in a debugged process P. If the text segment of P begins at 0x77E80000 in P’s virtual address space and if the debugger has mapped this same text segment at 0x01000000 in its virtual address space, which of the following is the virtual address used by the debugger in its WRITE operation, along with a description of how the debugger has mapped the virtual memory page containing this address?",MCQ,1,computer science,Medium,Computer Science
+"Let G = (V, E) be a connected, undirected graph, and let a and b be two distinct vertices in V. Let P_1 be the problem of finding a shortest simple path between a and b, and let P_2 be the problem of finding a longest simple path between a and b. Which of the following statements about P_1 and P_2 is true?",MCQ,1,computer science,Medium,Computer Science
+Statement 1| Linear regression estimator has the smallest variance among all unbiased estimators. Statement 2| The coefficients α assigned to the classifiers assembled by AdaBoost are always non-negative.,MCQ,1,computer science,Hard,Computer Science
+"Statement 1| Industrial-scale neural networks are normally trained on CPUs, not GPUs. Statement 2| The ResNet-50 model has over 1 billion parameters.",MCQ,1,computer science,Easy,Computer Science
+An integer overflow occurs when,MCQ,1,computer science,Hard,Computer Science
+Which of the following is not an example of presentation layer issues?,MCQ,1,computer science,Medium,Computer Science
+"How many labeled graphs with a score of (6, 2, 2, 2, 2, 2, 2) are there?",MCQ,1,computer science,Medium,Computer Science
+"Suppose that feedback is used on a binary symmetric channel with parameter $p=0.5$. Each time a $Y$ is received, it becomes the next transmission. Thus $X_1$ is Bern(1/2), $X_2=Y_1$, $X_3=Y_2$, \ldots, X_n=Y_{n-1}. Find $\lim_{n\to\infty} \frac{1}{n} I(X_n;Y_n)$ in bits.",MCQ,1,computer science,Easy,Computer Science
+Consider the discrete memoryless channel $Y=XZ$ where $X$ and $Z$ are independent binary random variables that take on values 0 and 1. Let $P(Z=1)=0.5$. Find the capacity of this channel in bits.,MCQ,1,computer science,Hard,Computer Science
+Explain and discuss why the branch and link register (BALR) instruction is usually one of the most important instruc-tions of the IBM/360-370 computers?,MCQ,1,computer science,Easy,Computer Science
+"Given the function f(x,y,z) below, write f(x,y,z) as a product ofmaxterms. f(x,y,z) = (z +x) (y +z) (x + y + z) (x+y)",MCQ,1,computer science,Medium,Computer Science
+Briefly discuss the major functional unit of the Central Processing Unit (CPU).,MCQ,1,computer science,Medium,Computer Science
+"Digital images are often represented by the red, green, and blue values (an RGB triplet) of each individual pixel in the image. A photographer is manipulating a digital image and overwriting the original image. Which of the following describes a lossless transformation of the digital image?",MCQ,1,computer science,Medium,Computer Science
+"The procedure below is intended to display the index in a list of unique names (nameList) where a particular name (targetName) is found. lf targetName is not found in nameList, the code should display 0.
+ PROCEDURE FindName (nameList, targetName)
+ {
+  index ← 0
+  FOR EACH name IN nameList
+  {
+   index ← index + 1
+   IF (name = targetName)
+   {
+   foundIndex ← index
+   }
+   ELSE
+   {
+   foundIndex ← 0
+   }
+  }
+  DISPLAY (foundIndex)
+ }
+ Which of the following procedure calls can be used to demonstrate that the procedure does NOT Work as intended?",MCQ,1,computer science,Medium,Computer Science
+Which of the following statements about floating-point arithmetic is NOT true?,MCQ,1,computer science,Medium,Computer Science
+"Which of the following considerations applies (apply) to choosing the page size in a paging system?
+I. An advantage of larger pages is that they lead to smaller page tables.
+II. An advantage of smaller pages is that they lead to less waste due to internal fragmentation.
+III. Normally, the dominant factor in disk access time is not dependent on page length, so longer pages can be used advantageously.",MCQ,1,computer science,Medium,Computer Science
+"Statement 1| For a continuous random variable x and its probability distribution function p(x), it holds that 0 ≤ p(x) ≤ 1 for all x. Statement 2| Decision tree is learned by minimizing information gain.",MCQ,1,computer science,Hard,Computer Science
+Statement 1| The set of all rectangles in the 2D plane (which includes non axisaligned rectangles) can shatter a set of 5 points. Statement 2| The VC-dimension of k-Nearest Neighbour classifier when k = 1 is infinite.,MCQ,1,computer science,Hard,Computer Science
+"For a neural network, which one of these structural assumptions is the one that most affects the trade-off between underfitting (i.e. a high bias model) and overfitting (i.e. a high variance model):",MCQ,1,computer science,Easy,Computer Science
+"Which one of the following is equal to P(A, B, C) given Boolean random variables A, B and C, and no independence or conditional independence assumptions between any of them?",MCQ,1,computer science,Hard,Computer Science
+What does EXE do when the STP solver times out on a constraint query for a particular path?,MCQ,1,computer science,Hard,Computer Science
+What tool can be used to perform SNMP enumeration?,MCQ,1,computer science,Easy,Computer Science
+"Suppose there are three routers between a source host and a destination host. Ignoring fragmentation, an IP datagram sent from the source host to the destination host will travel over how many interfaces? How many forwarding tables will be indexed to move the datagram from the source to the destination? Answer in [Interfaces, Tables].",MCQ,1,computer science,Hard,Computer Science
+How many distinct directed trees can be constructed from a undirected tree with 100 nodes?,MCQ,1,computer science,Medium,Computer Science
+"What is the output of the following program? PROGRAM TEST (output); VAR I, J, K, COUNT : integer; BEGIN I: = 1; J: = 2; K: = 3; count: = 1; write1n (I div J, K mod J); while count < = 3 DO BEGIN If I < J then If K > J then If (K > I) or (I = J) then write1n (I) ELSE write1n (J) ELSE write1n (K); CASE COUNT OF 1: J: = 0; 2: BEGIN K: = K - 1; J: = J + K END; 3:I: = 2 \textasteriskcentered I; END; count : = count + 1; END {while count........} END.",MCQ,1,computer science,Hard,Computer Science
+"In the NoNicks operating system, the time required by a single file-read operation has four nonoverlapping components:
+disk seek time-25 msec
+disk latency time-8 msec
+disk transfer time- 1 msec per 1,000 bytes
+operating system overhead-1 msec per 1,000 bytes + 10 msec
+In version 1 of the system, the file read retrieved blocks of 1,000 bytes. In version 2, the file read (along with the underlying layout on disk) was modified to retrieve blocks of 4,000 bytes. The ratio of-the time required to read a large file under version 2 to the time required to read the same large file under version 1 is approximately",MCQ,1,computer science,Medium,Computer Science
+Which of the following statements about a remote procedure call is true?,MCQ,1,computer science,Medium,Computer Science
+Consider the Bayesian network given below. How many independent parameters are needed for this Bayesian Network H -> U <- P <- W?,MCQ,1,computer science,Medium,Computer Science
+"Suppose we like to calculate P(H|E, F) and we have no conditional independence information. Which of the following sets of numbers are sufficient for the calculation?",MCQ,1,computer science,Easy,Computer Science
+"Statement 1| PCA and Spectral Clustering (such as Andrew Ng’s) perform eigendecomposition on two different matrices. However, the size of these two matrices are the same. Statement 2| Since classification is a special case of regression, logistic regression is a special case of linear regression.",MCQ,1,computer science,Medium,Computer Science
+_______________ is a popular tool used for network analysis in multiprotocol diverse network.,MCQ,1,computer science,Hard,Computer Science
+"A network with one primary and four secondary stations uses polling. The size of a data frame is 1000 bytes. The size of the poll, ACK, and NAK frames are 32 bytes each. Each station has 5 frames to send. How many total bytes are exchanged if each station can send only one frame in response to a poll?",MCQ,1,computer science,Medium,Computer Science
+"Let $X \sim N(0,1)$ and let the distortion measure be squared error. Here we do not allow block descriptions. Compute the minimum expected distortion for one bit quantization of $X$ using a squared error distortion measure.",MCQ,1,computer science,Medium,Computer Science
+"What is the output of the following program? main ( ) { intx = 5; inty = 5; printf(""%d%d\textbackslashn"", x++, x); printf(""%d%d\textbackslashn"", ++y, y); }",MCQ,1,computer science,Hard,Computer Science
+"For all strings x, the function x^M is defined recursively as follows.
+e^M= e, and
+if w is a string and a is a string with length 1, then
+(aw)^M = aw^Ma.
+Let a be a string with length 1, and let x and y be arbitrary strings. Which of the following is true?",MCQ,1,computer science,Hard,Computer Science
+"Statement 1| The back-propagation algorithm learns a globally optimal neural network with hidden layers. Statement 2| The VC dimension of a line should be at most 2, since I can find at least one case of 3 points that cannot be shattered by any line.",MCQ,1,computer science,Hard,Computer Science
+Statement 1| The maximum margin decision boundaries that support vector machines construct have the lowest generalization error among all linear classifiers. Statement 2| Any decision boundary that we get from a generative model with classconditional Gaussian distributions could in principle be reproduced with an SVM and a polynomial kernel of degree less than or equal to three.,MCQ,1,computer science,Medium,Computer Science
+"The AH Protocol provides source authentication and data integrity, but not",MCQ,1,computer science,Hard,Computer Science
+"Let F: K \times R \to MF:K×R→M be a secure PRF. For m \in Mm∈M define E(k,m) = \big[ r \gets R,\ \text{output } \big(r,\ F(k,r) \oplus m\big)\ \big]E(k,m)=[r←R, output (r, F(k,r)⊕m) ] Is EE symantically secure under CPA?",MCQ,1,computer science,Medium,Computer Science
+Can a stream cipher have perfect secrecy?,MCQ,1,computer science,Medium,Computer Science
+"Suppose Unix did not provide a way of passing file descriptors between processes, but still allowed inheriting file descriptors from a parent on fork and exec. What aspects of the OKWS design would break without file descriptor passing?
+1. It would be impossible for services to send messages to oklogd.
+2. It would be impossible for services to get a TCP connection to a database proxy.",MCQ,1,computer science,Hard,Computer Science
+"Consider Convolutional Neural Network D2 which takes input images of size 32x32 with 1 colour channels. The first layer of D2 uses 4 filters of size 5x5, a stride of 2, and zero-padding of width 1. Consider CNN D2 which takes input images of size 32x32 with 1 colour channels. The first layer of D2 uses 4 filters of size 5x5, a stride of 2, and zero-padding of width 1. What is the total number of weights defined for the entire activation output of this first layer? (ie. If you flattened all filters and channels into a single vector)",MCQ,1,computer science,Hard,Computer Science
+Given an image $$ \begin{array}{llllllll} 6 & 5 & 6 & 7 & 7 & 7 & 7 & 7 \\ 7 & 7 & 7 & 7 & 6 & 7 & 7 & 7 \\ 8 & 8 & 8 & 6 & 5 & 5 & 6 & 7 \\ 8 & 8 & 8 & 6 & 4 & 3 & 5 & 7 \\ 7 & 8 & 8 & 6 & 3 & 3 & 4 & 6 \\ 7 & 8 & 8 & 6 & 4 & 3 & 4 & 6 \\ 8 & 8 & 8 & 7 & 5 & 5 & 5 & 5 \\ 8 & 9 & 9 & 8 & 7 & 6 & 6 & 4 \end{array} $$ . Find an appropriate threshold for thresholding the following image into 2 regions using the histogram.,MCQ,1,computer science,Hard,Computer Science
+"A Chord based distributed hash table (DHT) with 26 address space is used in a peer- to-peer file sharing network. There are currently 10 active peers in the network with node ID N1, N11, N15, N23, N31, N40, N45, N51, N60, and N63. Show all the target key (in ascending order, ignore the node's identifier itself) for N1.",MCQ,1,computer science,Medium,Computer Science
+"A PL/I program uses the EDIT form of input. The declare statementof the program is as follows: DCL(A,B,C,D,E,F) FIXED(5,2) ; GCHAR(15)VAR, H CHAR(4) ; A data card used by the program has the following informationpunched on it (Note: The symbolbdenotes a blankspace). \downarrowcol.8\downarrowcol.34 AB-123 \textbullet 45b123 \textbullet 459123 \textbullet 456bb12345b18 \textbullet b 345912345B2GbCARS CARS CARS Show what will be stored in the memory locations correspond-ingto A, B, C, D, E, F, G and H when the followingstatement is executed: GETEDIT(A, B, C, D, E, F, G, H) [COL(10), F(7, 2), F(7, 2), X(2), F(4, 1), COL(34), F(5, 2), X(1), F(6, 3), F(1, 1), X(5), A(3), X(1), A(4)];",MCQ,1,computer science,Medium,Computer Science
+The language {ww | w in (0 + 1)*} is,MCQ,1,computer science,Medium,Computer Science
+The disadvantage of Grid search is,MCQ,1,computer science,Hard,Computer Science
+Write a FORTRAN program segment to compute values of the POISSON distribution given by P(X) = e^-mm^x/x! Assume (1) that X and m are integer variables; (2) that X and m are small enough that no term will exceed the size permitted for a real variable in your computer; and (3) that the function FACT (n) for computing n! is available.,MCQ,1,computer science,Medium,Computer Science
+Statement 1| Maximizing the likelihood of logistic regression model yields multiple local optimums. Statement 2| No classifier can do better than a naive Bayes classifier if the distribution of the data is known.,MCQ,1,computer science,Medium,Computer Science
+"Let HH be a Merkle-Damgard hash function is H:X^{\leq L} \to TH:X^≤L  →T. Construct a MAC from this HH as follows: \ \ S(k,m) = H(k \| m)  S(k,m)=H(k∥m). This mac is insecure because:",MCQ,1,computer science,Hard,Computer Science
+"Consider an additive white Gaussian noise channel with an expected output power constraint $P=2$. Thus $Y = X + Z$, $Z \sim N(0, 1)$, $Z$ is independent of $X$, and $E(Y)^2 \leq 2$. Find the channel capacity in bits.",MCQ,1,computer science,Medium,Computer Science
+"Let P be a procedure that for some inputs calls itself (i.e., is recursive). If P is guaranteed to terminate, which of the following statements must be true?
+I. P has a local variable.
+II. P has an execution path where it does not call itself.
+III. P either refers to a global variable or has at least one parameter.",MCQ,1,computer science,Medium,Computer Science

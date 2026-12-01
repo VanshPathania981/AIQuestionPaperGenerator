@@ -1,0 +1,61 @@
+
+question_text,question_type,marks,topic_name,difficulty
+"If A = {1, 2} and B = {a, b}, how many relations can be defined from A to B?",MCQ,2,Relations and Functions,easy
+Define a relation from set A to set B. Give an example.,SHORT_ANSWER,3,Relations and Functions,easy
+"Explain reflexive, symmetric and transitive relations with suitable examples.",LONG_ANSWER,8,Relations and Functions,medium
+What is a one-one function? Give an example.,SHORT_ANSWER,4,Relations and Functions,medium
+Which data structure follows FIFO?,MCQ,1,Data Structures,easy
+A relation from set A to set B is a subset of which set?,MCQ,1,Relations and Functions,easy
+"If A has 2 elements and B has 3 elements, how many ordered pairs are in A × B?",MCQ,1,Relations and Functions,easy
+A function is a special type of which mathematical structure?,MCQ,1,Relations and Functions,easy
+What is the domain of a function?,MCQ,1,Relations and Functions,medium
+Define a relation between two sets.,SHORT_ANSWER,1,Relations and Functions,easy
+Differentiate between the domain and range of a function.,SHORT_ANSWER,1,Relations and Functions,easy
+Explain the different types of functions with suitable examples.,LONG_ANSWER,5,Relations and Functions,medium
+What is a computer?,SHORT_ANSWER,2,Introduction to Computers,easy
+What does CPU stand for?,MCQ,1,Introduction to Computers,easy
+What is the full form of CPU?,SHORT_ANSWER,1,Introduction to Computers,easy
+Name any two input devices.,SHORT_ANSWER,2,Introduction to Computers,easy
+What is RAM?,SHORT_ANSWER,2,Introduction to Computers,easy
+What is an operating system?,SHORT_ANSWER,2,Introduction to Computers,easy
+What is the full form of HTML?,SHORT_ANSWER,1,Data Structures,easy
+What is a variable in programming?,SHORT_ANSWER,2,Data Structures,easy
+What is a loop?,SHORT_ANSWER,2,Data Structures,easy
+What is a programming language?,SHORT_ANSWER,2,Data Structures,easy
+What is an algorithm?,SHORT_ANSWER,2,Data Structures,easy
+Explain the difference between RAM and ROM.,SHORT_ANSWER,4,Introduction to Computers,medium
+Explain the main functions of an operating system.,LONG_ANSWER,5,Introduction to Computers,medium
+Differentiate between input and output devices with examples.,SHORT_ANSWER,4,Introduction to Computers,medium
+Explain the difference between primary and secondary memory.,SHORT_ANSWER,4,Introduction to Computers,medium
+What is the difference between a compiler and an interpreter?,LONG_ANSWER,5,Data Structures,medium
+Explain the difference between a while loop and a for loop.,SHORT_ANSWER,4,Data Structures,medium
+What is a function in programming? Explain its advantages.,LONG_ANSWER,5,Data Structures,medium
+Explain the difference between syntax errors and logical errors.,SHORT_ANSWER,4,Data Structures,medium
+What is an array? Explain its use in programming.,SHORT_ANSWER,4,Data Structures,medium
+Explain the concept of object-oriented programming.,LONG_ANSWER,5,Data Structures,medium
+Explain how virtual memory works and analyze its limitations.,LONG_ANSWER,8,Introduction to Computers,hard
+Analyze how deadlock can occur in an operating system and explain the four necessary conditions.,LONG_ANSWER,8,Introduction to Computers,hard
+"Compare paging and segmentation in memory management, including their advantages and disadvantages.",LONG_ANSWER,8,Introduction to Computers,hard
+Analyze the impact of cache memory on CPU performance using the concepts of locality of reference.,LONG_ANSWER,8,Introduction to Computers,hard
+Explain how a recursive algorithm works and analyze its time and space complexity.,LONG_ANSWER,8,Data Structures,hard
+"Compare merge sort and quicksort in terms of time complexity, space complexity, and practical performance.",LONG_ANSWER,8,Data Structures,hard
+Analyze how hash collisions occur and compare separate chaining with open addressing.,LONG_ANSWER,8,Data Structures,hard
+Explain how a binary search tree can become unbalanced and analyze its effect on search complexity.,LONG_ANSWER,8,Data Structures,hard
+"Evaluate the differences between process synchronization using mutexes and semaphores, including possible problems.",LONG_ANSWER,8,Introduction to Computers,hard
+Design an efficient approach to detect duplicate elements in a large array and justify its time and space complexity.,LONG_ANSWER,8,Data Structures,hard
+
+"Explain how a stack can be implemented using an array and describe its operations.",SHORT_ANSWER,4,Data Structures,medium
+"Why is binary search more efficient than linear search for sorted data?",SHORT_ANSWER,4,Algorithms,medium
+"Explain how a queue works and describe one real-world application.",SHORT_ANSWER,4,Data Structures,medium
+"Compare the time complexity of linear search and binary search.",SHORT_ANSWER,5,Algorithms,medium
+"Explain how recursion differs from iteration with an example.",SHORT_ANSWER,5,Programming,medium
+"Analyze how a poor choice of data structure can affect an algorithm's performance.",SHORT_ANSWER,5,Data Structures,hard
+"Explain the difference between deadlock prevention and deadlock avoidance.",SHORT_ANSWER,5,Operating Systems,hard
+"Analyze how hash collisions affect lookup performance in a hash table.",SHORT_ANSWER,5,Data Structures,hard
+"Explain how dynamic memory allocation can cause memory fragmentation.",SHORT_ANSWER,5,Operating Systems,hard
+"Compare process scheduling algorithms and explain their impact on system performance.",SHORT_ANSWER,5,Operating Systems,hard
+"What is an operating system? Give two examples.",LONG_ANSWER,5,Introduction to Computers,easy
+"Explain the basic functions of a computer system with examples.",LONG_ANSWER,5,Introduction to Computers,easy
+"Describe the difference between hardware and software with examples.",LONG_ANSWER,5,Introduction to Computers,easy
+"Explain the basic structure of an array and how elements are accessed.",LONG_ANSWER,5,Data Structures,easy
+"Describe the steps involved in writing and executing a simple computer program.",LONG_ANSWER,5,Programming,easy

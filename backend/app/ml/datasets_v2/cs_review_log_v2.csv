@@ -1,0 +1,11 @@
+question_number,original_difficulty,reviewed_difficulty,status,reason
+1,Easy,Easy,Keep,Problem specification and requirement clarification
+2,Easy,Easy,Keep,Simple nested loop tracing
+3,Hard,Hard,Pending,Answer options required for reliable review
+4,Easy,Easy,Keep,Basic bitmap graphics knowledge
+5,Medium,Medium,Keep,Expression unification reasoning
+6,Hard,Hard,Keep,Hexadecimal conversion and bit percentage calculation
+7,Easy,Hard,Change,Cache mapping and write through memory analysis
+8,Easy,Easy,Keep,Simple matrix rank calculation
+9,Easy,Easy,Keep,Basic nearest neighbor runtime knowledge
+10,Hard,Hard,Keep,Neural network activation and optimization concepts

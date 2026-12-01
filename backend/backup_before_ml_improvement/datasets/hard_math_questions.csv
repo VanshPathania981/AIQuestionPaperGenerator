@@ -1,0 +1,11 @@
+question_text,question_type,marks,topic_name,difficulty,subject
+"Prove by mathematical induction that the sum of the first n natural numbers is n(n+1)/2.",Long Answer,8,Mathematical Induction,Hard,Mathematics
+"Find the general solution of a second order linear differential equation with constant coefficients.",Long Answer,10,Differential Equations,Hard,Mathematics
+"Evaluate a definite integral using integration by parts and justify each step.",Long Answer,8,Integration,Hard,Mathematics
+"Find and classify the critical points of a multivariable function using second order partial derivatives.",Long Answer,10,Calculus,Hard,Mathematics
+"Solve a system of three linear equations using matrix inversion and verify the solution.",Long Answer,8,Linear Algebra,Hard,Mathematics
+"Prove that a given sequence converges using the formal epsilon definition of convergence.",Long Answer,10,Sequences and Series,Hard,Mathematics
+"Derive the eigenvalues and eigenvectors of a parameterized matrix and discuss diagonalizability.",Long Answer,10,Linear Algebra,Hard,Mathematics
+"Determine the convergence of an infinite series using an appropriate convergence test and justify the result.",Long Answer,8,Sequences and Series,Hard,Mathematics
+"Use Lagrange multipliers to find and classify constrained extrema of a function.",Long Answer,10,Multivariable Calculus,Hard,Mathematics
+"Prove a trigonometric identity using transformations and algebraic reasoning.",Long Answer,8,Trigonometry,Hard,Mathematics

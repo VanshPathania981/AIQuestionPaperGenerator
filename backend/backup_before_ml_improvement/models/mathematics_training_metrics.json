@@ -1,0 +1,70 @@
+{
+    "model_type": "Experimental Mathematics",
+    "dataset_size": 21,
+    "training_size": 14,
+    "testing_size": 7,
+    "accuracy": 0.8571428571428571,
+    "macro_precision": 0.8333333333333334,
+    "macro_recall": 0.8888888888888888,
+    "macro_f1": 0.8222222222222223,
+    "classification_report": {
+        "Easy": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 3.0
+        },
+        "Medium": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+        },
+        "Hard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+        },
+        "accuracy": 0.8571428571428571,
+        "macro avg": {
+            "precision": 0.8333333333333334,
+            "recall": 0.8888888888888888,
+            "f1-score": 0.8222222222222223,
+            "support": 7.0
+        },
+        "weighted avg": {
+            "precision": 0.9285714285714286,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.8666666666666666,
+            "support": 7.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            2,
+            1,
+            0
+        ],
+        [
+            0,
+            1,
+            0
+        ],
+        [
+            0,
+            0,
+            3
+        ]
+    ],
+    "class_labels": [
+        "Easy",
+        "Medium",
+        "Hard"
+    ],
+    "class_distribution": {
+        "Hard": 10,
+        "Easy": 7,
+        "Medium": 4
+    }
+}
